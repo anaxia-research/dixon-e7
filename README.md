@@ -37,3 +37,10 @@ python3 run_sanity.py
 ## License
 
 MIT, see `LICENSE`.
+
+## Other folders
+
+`null-projected-sym/` holds the checks for Section 8 and Appendix I of the companion paper
+*Null-Projected Super Yang–Mills Exists Only in Residual Dimension Ten or Two* (Preprints 202610.3127,
+version 4): the rank-three T-algebras and the algebras e8^(n) of exceptional periodicity. See the README
+in that folder.
