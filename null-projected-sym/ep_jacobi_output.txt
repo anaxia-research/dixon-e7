@@ -1,0 +1,4 @@
+e8^(1) = so(16) + S+ (dim 128): bracket antisymmetric to 3.6e-15; Jacobi on three spinors, relative defect 3.57e-17
+  five-grading by h: degrees on so(16): {-2: 14, 0: 92, 2: 14}; on S+: {-1: 64, 1: 64}
+e8^(2) = so(24) + S+ (dim 2048): bracket antisymmetric to 7.1e-14; Jacobi on three spinors, relative defect 4.05e-02
+  five-grading by h: degrees on so(24): {-2: 22, 0: 232, 2: 22}; on S+: {-1: 1024, 1: 1024}
